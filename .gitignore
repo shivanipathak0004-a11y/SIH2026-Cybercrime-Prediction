@@ -4,3 +4,7 @@ frontend/dist/
 __pycache__/
 *.pyc
 *.log
+venv/
+__pycache__/
+*.pyc
+.env
